@@ -10,7 +10,7 @@ Create the HTML and CSS needed to replicate [this exact same picture](https://gi
 
 <onlyfor saas="false" withBanner="false">
   
-## 🌱 How to start this project
+## 🌱 How to start this project?
 
 Do not clone this repository because we are going to be using a different template.
 
