@@ -30,13 +30,13 @@ https://github.com/4GeeksAcademy/html-hello
 
 ## Estrategia
 
-Comienza por identificar que `<etiquetas>` HTML puedes usar para este sitio web, por ejemplo `<div>`, `<p>`, etc.
+Comienza por identificar qué `<etiquetas>` HTML puedes usar para este sitio web, por ejemplo `<div>`, `<p>`, etc.
 
 Aquí tienes una pista de una buena estrategia:
 
-![Estrategia para post de Instagram](https://github.com/breatheco-de/exercise-instagram-post/blob/master/instagram-post-strategy.gif?raw=true)
+![Estrategia para publicación de Instagram](https://github.com/breatheco-de/exercise-instagram-post/blob/master/instagram-post-strategy.gif?raw=true)
  
-Este website utiliza la font `Roboto-type` de Google Fonts e íconos de Font Awesome:
+Este sitio web utiliza la fuente `Roboto` de Google Fonts e íconos de Font Awesome:
 
 - [https://fonts.google.com/](https://fonts.google.com/)
 - [https://fontawesome.com/](https://fontawesome.com/) ⚠️ Importante: [impórtalo usando una CDN](https://cdnjs.com/libraries/font-awesome) (copia el primer link) en lugar de buscarlo por la página oficial (pregunta al profesor si necesitas ayuda)
@@ -50,11 +50,11 @@ Pregúntale al instructor o a tus compañeros de clase de inmediato, no te quede
 Este ejercicio cubre los siguientes fundamentos:
 
 1. Estructura básica para cualquier sitio web HTML5.
-2. La etiqueta `<link>` para importar Reglas CSS.
+2. La etiqueta `<link>` para importar reglas CSS.
 3. Utilizar fuentes (fonts) de Google.
 4. Usar los diferentes selectores disponibles en CSS.
 5. Trabajar con contenedores: borde, relleno y márgenes.  
 6. Overflow.  
 7. Usar Flex vs Position vs Float vs Display.  
 
-Este y otros ejercicios son usados para [aprender a programar](https://4geeksacademy.com/es/aprender-a-programar/aprender-a-programar-desde-cero) por parte de los alumnos de 4Geeks Academy [Coding Bootcamp](https://4geeksacademy.com/us/coding-bootcamp) realizado por [Alejandro Sánchez](https://twitter.com/alesanchezr) y muchos otros contribuyentes. Conoce más sobre nuestros [Cursos de Programación](https://4geeksacademy.com/es/curso-de-programacion-desde-cero?lang=es) para convertirte en [Full Stack Developer](https://4geeksacademy.com/es/coding-bootcamps/desarrollador-full-stack/?lang=es), o nuestro [Data Science Bootcamp](https://4geeksacademy.com/es/coding-bootcamps/curso-datascience-machine-learning).
+Este y otros ejercicios son usados para [aprender a programar](https://4geeksacademy.com/es/aprender-a-programar/aprender-a-programar-desde-cero) por parte de los alumnos de 4Geeks Academy [Coding Bootcamp](https://4geeksacademy.com/us/coding-bootcamp) realizados por [Alejandro Sánchez](https://twitter.com/alesanchezr) y muchos otros contribuyentes. Conoce más sobre nuestros [Cursos de Programación](https://4geeksacademy.com/es/curso-de-programacion-desde-cero?lang=es) para convertirte en [Full Stack Developer](https://4geeksacademy.com/es/coding-bootcamps/desarrollador-full-stack/?lang=es), o nuestro [Data Science Bootcamp](https://4geeksacademy.com/es/coding-bootcamps/curso-datascience-machine-learning).
